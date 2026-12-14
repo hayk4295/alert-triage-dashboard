@@ -1,0 +1,5 @@
+{"id":"alert-100","observed_at":"2026-12-14T09:10:00Z","asset":"shop-db-01","rule":"Backup age exceeded","severity":"critical","state":"open"}
+{"id":"alert-101","observed_at":"2026-12-14T09:12:00Z","asset":"shop-db-01","rule":"Backup age exceeded","severity":"medium","state":"acknowledged"}
+{"id":"alert-101","observed_at":"2026-12-14T09:12:00Z","asset":"shop-db-01","rule":"Backup age exceeded","severity":"medium","state":"acknowledged"}
+{"id":"alert-102","observed_at":"2026-12-14T09:25:00Z","asset":"orders-api-01","rule":"Error rate above baseline","severity":"high","state":"open"}
+{"id":"alert-103","observed_at":"2026-12-14T09:30:00Z","asset":"worker-01","rule":"Disk space warning","severity":"medium","state":"closed"}
